@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Capacitor / Android gerados
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+*.iml
+*.hprof
+
+# Sistema
+.DS_Store
+Thumbs.db

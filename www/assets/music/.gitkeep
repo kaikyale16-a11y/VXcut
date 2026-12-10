@@ -1,0 +1,3 @@
+# Coloque aqui os arquivos <id>.mp3 das 32 trilhas da biblioteca
+# (ids na variável MUSIC_TRACKS em www/index.html).
+# Depois rode: npx cap sync android

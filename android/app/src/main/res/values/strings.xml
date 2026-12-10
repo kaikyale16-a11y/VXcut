@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VXcut</string>
+    <string name="title_activity_main">VXcut</string>
+    <string name="package_name">com.vexa.vxcut</string>
+    <string name="custom_url_scheme">com.vexa.vxcut</string>
+</resources>
